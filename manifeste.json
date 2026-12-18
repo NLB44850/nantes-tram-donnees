@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "apk": null,
+ "fichiers": [
+  {
+   "nom": "L1_horaires.json",
+   "chemin": "donnees/L1_horaires.json",
+   "taille": 20764,
+   "sha256": "81bbba8b3c38e1d125011020427d63160c9d07b8d46e53108839b2743125c8f5",
+   "apkMin": 0
+  },
+  {
+   "nom": "vie.json",
+   "chemin": "donnees/vie.json",
+   "taille": 262381,
+   "sha256": "64402cccdc56dbf3a891c51279e9e3ff5e3eea1ed502661c9d3b4916a3dd7b65",
+   "apkMin": 0
+  }
+ ]
+}
