@@ -1,6 +1,11 @@
 {
- "version": 2,
- "apk": null,
+ "version": 3,
+ "apk": {
+  "code": 25,
+  "nom": "0.1.25",
+  "url": "https://github.com/NLB44850/nantes-tram-donnees/releases/download/build-25/NantesTram.apk",
+  "taille": 112277205
+ },
  "fichiers": [
   {
    "nom": "L1_horaires.json",
@@ -21,8 +26,8 @@
   {
    "nom": "L1_decor.json",
    "chemin": "donnees/L1_decor.json.gz",
-   "taille": 8050017,
-   "sha256": "bc91487dbf2d5a59b7b0c336fc0ba5b4df6134184eaedda7122c79ad1b838daf",
+   "taille": 13187245,
+   "sha256": "8538b87b6d835593cf5659a36ecf5c038d23bc03014fdc1811454fb5aa8f82c8",
    "apkMin": 0,
    "gz": true
   }
